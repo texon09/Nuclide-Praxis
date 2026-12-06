@@ -245,7 +245,12 @@ export function App() {
       <header className="site-header">
         <div className="header-inner">
           <Link className="brand" to="/">
-            <img src="/favicon.svg" width="36" height="36" alt="" />
+            <img
+              src={import.meta.env.BASE_URL + "favicon.svg"}
+              width="36"
+              height="36"
+              alt=""
+            />
             {site.name}
           </Link>
           <Button
