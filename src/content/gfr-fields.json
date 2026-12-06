@@ -1,0 +1,547 @@
+{
+  "method": [
+    {
+      "key": "method",
+      "label": "Calculation method",
+      "unit": "method",
+      "required": false,
+      "advanced": false
+    }
+  ],
+  "patient": [
+    {
+      "key": "patient.name",
+      "label": "Patient name (optional)",
+      "unit": "",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "patient.pid",
+      "label": "Patient ID (optional)",
+      "unit": "",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "patient.age",
+      "label": "Age",
+      "unit": "years",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "patient.sex",
+      "label": "Sex",
+      "unit": "sex",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "patient.weight",
+      "label": "Weight",
+      "unit": "kg",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "patient.height",
+      "label": "Height",
+      "unit": "cm",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "options.bsaFormula",
+      "label": "BSA equation",
+      "unit": "bsa",
+      "required": false,
+      "advanced": false
+    }
+  ],
+  "tracer": [
+    {
+      "key": "tracerKey",
+      "label": "Radiopharmaceutical",
+      "unit": "tracer",
+      "required": false,
+      "advanced": false
+    }
+  ],
+  "custom": [
+    {
+      "key": "customTracerHalfLife",
+      "label": "Physical half-life",
+      "unit": "min",
+      "required": true,
+      "advanced": false
+    }
+  ],
+  "injection": [
+    {
+      "key": "dose.injDate",
+      "label": "Injection date",
+      "unit": "date",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "dose.injTime",
+      "label": "Injection time",
+      "unit": "time",
+      "required": true,
+      "advanced": false
+    }
+  ],
+  "calibrator": [
+    {
+      "key": "dose.preActivity",
+      "label": "Pre-injection activity",
+      "unit": "activity",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "dose.preUnit",
+      "label": "Pre-injection activity unit",
+      "unit": "activity-unit",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.preDate",
+      "label": "Pre-injection assay date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.preTime",
+      "label": "Pre-injection assay time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.residualActivity",
+      "label": "Residual syringe activity",
+      "unit": "activity",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.residualUnit",
+      "label": "Residual syringe activity unit",
+      "unit": "activity-unit",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.residualDate",
+      "label": "Residual syringe assay date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.residualTime",
+      "label": "Residual syringe assay time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.tubingActivity",
+      "label": "Tubing residual activity",
+      "unit": "activity",
+      "required": false,
+      "advanced": true
+    },
+    {
+      "key": "dose.tubingUnit",
+      "label": "Tubing residual activity unit",
+      "unit": "activity-unit",
+      "required": false,
+      "advanced": true
+    }
+  ],
+  "gamma": [
+    {
+      "key": "dose.gcPatFull",
+      "label": "Patient full syringe",
+      "unit": "counts",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcPreCountDate",
+      "label": "Patient full syringe count date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcPreCountTime",
+      "label": "Patient full syringe count time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcPatEmpty",
+      "label": "Patient empty syringe",
+      "unit": "counts",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcPostCountDate",
+      "label": "Patient empty syringe count date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcPostCountTime",
+      "label": "Patient empty syringe count time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcStdFull",
+      "label": "Standard full",
+      "unit": "counts",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcStdFullCountDate",
+      "label": "Standard full count date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcStdFullCountTime",
+      "label": "Standard full count time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcStdEmpty",
+      "label": "Standard empty",
+      "unit": "counts",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcStdEmptyCountDate",
+      "label": "Standard empty count date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcStdEmptyCountTime",
+      "label": "Standard empty count time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcTubGross",
+      "label": "Tubing residual",
+      "unit": "counts",
+      "required": false,
+      "advanced": true
+    },
+    {
+      "key": "dose.gcTubCountDate",
+      "label": "Tubing residual count date",
+      "unit": "date",
+      "required": false,
+      "advanced": true
+    },
+    {
+      "key": "dose.gcTubCountTime",
+      "label": "Tubing residual count time",
+      "unit": "time",
+      "required": false,
+      "advanced": true
+    },
+    {
+      "key": "dose.gcBg",
+      "label": "Camera background",
+      "unit": "counts",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcDuration",
+      "label": "Camera counting duration",
+      "unit": "time-duration",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "dose.gcDurationUnit",
+      "label": "Camera duration unit",
+      "unit": "duration-unit",
+      "required": false,
+      "advanced": false
+    }
+  ],
+  "standard": [
+    {
+      "key": "standard.activity",
+      "label": "Standard activity",
+      "unit": "activity",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "standard.unit",
+      "label": "Standard activity unit",
+      "unit": "activity-unit",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.assayDate",
+      "label": "Activity reference date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.assayTime",
+      "label": "Activity reference time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.countDate",
+      "label": "Standard count date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.countTime",
+      "label": "Standard count time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.vstd",
+      "label": "Final dilution volume",
+      "unit": "volume",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "standard.vstdUnit",
+      "label": "Final dilution volume unit",
+      "unit": "volume-unit",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.aliquotVol",
+      "label": "Standard aliquot volume",
+      "unit": "volume",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "standard.aliquotVolUnit",
+      "label": "Aliquot volume unit",
+      "unit": "volume-unit",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.emptyCounts",
+      "label": "Empty tube",
+      "unit": "counts",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.grossA",
+      "label": "Reading 1",
+      "unit": "counts",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "standard.grossB",
+      "label": "Reading 2",
+      "unit": "counts",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.grossC",
+      "label": "Reading 3",
+      "unit": "counts",
+      "required": false,
+      "advanced": true
+    },
+    {
+      "key": "standard.grossD",
+      "label": "Reading 4",
+      "unit": "counts",
+      "required": false,
+      "advanced": true
+    },
+    {
+      "key": "standard.bg",
+      "label": "Background",
+      "unit": "counts",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "standard.duration",
+      "label": "Counting duration",
+      "unit": "min",
+      "required": true,
+      "advanced": false
+    }
+  ],
+  "sample": [
+    {
+      "key": "drawDate",
+      "label": "Blood draw date",
+      "unit": "date",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "drawTime",
+      "label": "Blood draw time",
+      "unit": "time",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "countDate",
+      "label": "Sample count date",
+      "unit": "date",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "countTime",
+      "label": "Sample count time",
+      "unit": "time",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "plasmaVolume",
+      "label": "Plasma aliquot volume",
+      "unit": "volume",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "volUnit",
+      "label": "Plasma volume unit",
+      "unit": "volume-unit",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "grossA",
+      "label": "Reading 1",
+      "unit": "counts",
+      "required": true,
+      "advanced": false
+    },
+    {
+      "key": "grossB",
+      "label": "Reading 2",
+      "unit": "counts",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "grossC",
+      "label": "Reading 3",
+      "unit": "counts",
+      "required": false,
+      "advanced": true
+    },
+    {
+      "key": "grossD",
+      "label": "Reading 4",
+      "unit": "counts",
+      "required": false,
+      "advanced": true
+    },
+    {
+      "key": "bg",
+      "label": "Background",
+      "unit": "counts",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "duration",
+      "label": "Counting duration",
+      "unit": "min",
+      "required": true,
+      "advanced": false
+    }
+  ],
+  "comparison": [
+    {
+      "key": "comparison.eGFR",
+      "label": "eGFR",
+      "unit": "mL/min/1.73 m²",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "comparison.eGFRMethod",
+      "label": "eGFR method",
+      "unit": "",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "comparison.gatesGFR",
+      "label": "Gates GFR",
+      "unit": "mL/min/1.73 m²",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "comparison.bmGFROther",
+      "label": "Other measured GFR",
+      "unit": "mL/min/1.73 m²",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "comparison.normalGFR",
+      "label": "Normal GFR (reference range or value)",
+      "unit": "",
+      "required": false,
+      "advanced": false
+    },
+    {
+      "key": "comparison.notes",
+      "label": "Comparison notes",
+      "unit": "",
+      "required": false,
+      "advanced": false
+    }
+  ]
+}
