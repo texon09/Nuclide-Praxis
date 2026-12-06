@@ -1,0 +1,46 @@
+{
+  "name": "Nuclide Praxis",
+  "owner": "Ms. Sarika Paunikar",
+  "role": "Assistant Professor and Scientific Officer D",
+  "institution": "ACTREC–TMC, Kharghar, Navi Mumbai",
+  "bio": "Ms. Sarika Paunikar, Assistant Professor and Scientific Officer D, ACTREC–TMC, Kharghar, Navi Mumbai. Formerly Bhabha Atomic Research Centre.",
+  "formerAffiliation": "Formerly with the Bhabha Atomic Research Centre.",
+  "position": "Plasma clearance GFR, with every step shown.",
+  "education": [
+    "B.Sc. (Microbiology, Chemistry, Botany) Sindhu College Nagpur",
+    "M.Sc. Plant Biotechnology & Molecular Biology, PGTD RTM Nagpur University",
+    "Diploma in Medical Radioisotope Techniques (BARC)",
+    "M.Sc. Nuclear Medicine Technology & Hospital Radiopharmacy (BARC)",
+    "Certificate course in Computer Aided Drug Development and Designing"
+  ],
+  "certifications": [
+    "Radiation Safety Officer II (Diagnostic), Nuclear Medicine",
+    "Radiation Safety Officer III (Medical Cyclotron Facility)"
+  ],
+  "interests": [
+    "Radiopharmacy",
+    "Radiochemistry",
+    "Radionuclide production",
+    "Cyclotron",
+    "Preclinical studies",
+    "Radiation protection",
+    "Instrumentation",
+    "Quality control",
+    "Drug designing"
+  ],
+  "email": "",
+  "photo": "",
+  "domain": "",
+  "ogImage": "",
+  "privacy": "Calculator data stays in your browser",
+  "disclaimer": "This application is a calculation and research-support tool. The estimated GFR depends on the radiopharmaceutical, sampling protocol, measurement method, and validated mathematical model used. Results should be interpreted by appropriately qualified clinical personnel and should not replace established institutional protocols or clinical judgment.",
+  "toolDescription": "Enter doses, counts and times. Get absolute and BSA-normalized GFR, a full calculation trail, and automatic quality checks.",
+  "navigation": [
+    ["/", "Home"],
+    ["/about", "About"],
+    ["/tools", "Tools"],
+    ["/publications", "Publications & Teaching"],
+    ["/resources", "Resources"],
+    ["/contact", "Contact"]
+  ]
+}

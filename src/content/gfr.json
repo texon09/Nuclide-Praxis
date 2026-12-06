@@ -1,0 +1,34 @@
+{
+  "tabs": ["Calculator", "Method & formulas", "Quality checks", "References"],
+  "gamma": "Record the full and empty readings for the patient syringe and the standard separately. Each reading is decay-corrected from its own counting date and time to injection time. Use the same camera and geometry throughout.",
+  "hold": "Do not report this result",
+  "verify": "Single-sample coefficients should be checked against the primary papers before clinical use.",
+  "storage": "Saved calculations live only in this browser. Patient name and ID are optional.",
+  "method": [
+    "Calibrate each plasma sample to percent injected dose per litre (%ID/L) using the diluted standard, net administered activity, and aliquot volumes.",
+    "For the two-point fit, k = ln(P₁/P₂)/(t₂ − t₁), C₀ = P₁ exp(kt₁), and AUC = C₀/k. The slope-intercept GFR is 100,000/AUC in mL/min.",
+    "Normalise slope-intercept clearance by 1.73/BSA, apply the Brøchner-Mortensen correction aGFR − bGFR², and recover absolute GFR by multiplying by BSA/1.73.",
+    "Fleming 2005 uses a regression in ln(Vapp × 1.73/BSA), with Vapp = 100/P₁ in litres. Gref & Karp 2009 calculates ECV = 8116.6 × BSA − 28.2 in mL and uses −ln(ECV/Vapp) × ECV/t × 1.73/BSA, with Vapp in mL."
+  ],
+  "background": [
+    "The two-point slope-intercept method with the Brøchner-Mortensen (BM) quadratic correction is this tool's primary/most-validated method, following the original British Nuclear Medicine Society (BNMS) guideline (Fleming et al. 2004). It was preferred over the Chantler correction (a single fixed multiplier, f≈0.87) because BM correctly handles the way the percentage error of the uncorrected slope-intercept clearance grows at higher GFR, whereas a fixed multiplier cannot. That 2004 guideline explicitly recommends against single-sample methods, citing systematic errors at both low and high GFR and the lack of an internal two-point QC check.",
+    "This tool also offers two single-sample methods as a secondary, higher-error-margin option, because the 2018 BNMS guideline update (Burniston M et al., for the British Nuclear Medicine Society) reversed that earlier position: citing Monte Carlo modelling showing an average error of about 4% for single-sample GFR (SS-GFR) against the ~10% test–retest repeatability of GFR measurement by any method, it recommends SS-GFR for routine use provided proactive QC checks are applied. The two formulas implemented are given in the \"Single-sample formulas\" section below. Note on source verification: the exact numeric coefficients in those formulas were extracted from the BNMS 2018 guideline PDF via two independent automated extraction passes that returned identical values — this is not equivalent to reading the primary journal papers directly, and independent verification against Fleming et al. 2005 and Gref & Karp 2009 (full citations below) is recommended before clinical use.",
+    "BNMS requires the first sample no earlier than 2 h (to avoid the fast distribution-phase exponential) and the second/third/fourth sample between 3–5 h in patients with normal renal function. A nominal 2 h + 4 h pair sits at the earliest edge of that window for the first sample and comfortably inside it for the second — acceptable, though a separate iohexol two-point validation study found 2 h + 5 h performed marginally better under the newer (2009) Jødal–Brøchner-Mortensen correction, a different correction equation from the one used here."
+  ],
+  "formulas": [
+    "k = ln(P₁ / P₂) / (t₂ − t₁) C₀ = P₁ · e^(k·t₁)",
+    "AUC = C₀ / k GFR_SI (mL/min) = (100 / AUC) × 1000",
+    "BSA (m²) = 0.024265 × W^0.5378 × H^0.3964",
+    "GFR_SI,corr = GFR_SI × (1.73 / BSA)",
+    "Adult: GFR = 0.9908·GFR_SI,corr − 0.001218·GFR_SI,corr²",
+    "Paediatric: GFR = 1.01·GFR_SI,corr − 0.0017·GFR_SI,corr²",
+    "Combined mean: GFR = 1.0004·GFR_SI,corr − 0.00146·GFR_SI,corr²",
+    "Vapp(t) [L] = 100 / P(t) Vapp,norm(t) [L/1.73m²] = Vapp(t) × (1.73/BSA)",
+    "GFR [mL/min/1.73m²] = t⁻¹ · [ −11297 − 4883·BSA − 41.9·t + (5862 + 1282·BSA + 15.5·t) · ln(Vapp,norm) ]",
+    "ECV [mL] = 8116.6·BSA − 28.2",
+    "GFR [mL/min/1.73m²] = −ln(ECV/Vapp) · (ECV/t) · (1.73/BSA)",
+    "GFR_abs = GFR_norm × (BSA/1.73)",
+    "Du Bois BSA (m²) = 0.007184 × W^0.425 × H^0.725",
+    "Mosteller BSA (m²) = √(H × W / 3600)"
+  ]
+}
